@@ -1,7 +1,6 @@
 # gardening-tools — AGENTS.md
 
 Repo-specific rules and design decisions for the 3D-printable gardening accessories collection.
-Applies on top of the parent [`/Users/jcalavia/Development/Github/3d-design/AGENTS.md`](../AGENTS.md) conventions.
 
 ## Purpose
 
